@@ -1,117 +1,90 @@
-# 🐺 Welcome to the Arctic!
+# Welcome to the Arctic!
 
-**Independent Developer · Gamer · Creator · Lifelong Learner**
+**Creator · Gamer · Independent Developer**
+
+Alaska, USA · The Last Frontier
 
 *Driven by curiosity. Guided by logic. Inspired by possibility.*
 
-## ❄️ About Me
+---
 
-I'm ArcticJakal, an Alaska-based creator with a passion for gaming, technology, problem-solving and creative exploration.
+## About Me
 
-I've always enjoyed understanding how things work, exploring how they could work better, and finding ways to bring different ideas together.
+I'm ArcticJakal, an Alaskan creator, gamer and independent developer. I enjoy understanding how things work, finding ways to make them better and combining different interests into something useful, creative or simply fun.
 
-My background is not in professional software development. While my early experience with programming dates back to school, my strengths and interests today lean toward logical and analytical thinking, systems design, organization, usability and creative problem-solving.
+My early experience with programming dates back to school. Rather than coming from a professional programming background, I approach development through logical and analytical thinking, curiosity, systems design and an interest in usability.
 
-AI-assisted development has opened opportunities for me to pursue ideas that previously felt out of reach due to time, experience or technical limitations. It has allowed me to combine many of my interests in new and exciting ways while continually expanding my understanding of software development.
+AI-assisted development has helped me explore ideas that previously felt out of reach due to time or technical experience. It's an opportunity to learn, experiment and bring my interests together in new ways, while continuing to build my understanding of software development.
 
-I'm still learning, experimenting and challenging myself to explore what's possible as an independent creator.
+## How I Develop
 
-## 🧭 My Development Philosophy
+**Human-directed · AI-assisted · Thoughtfully developed · Continuously improving**
 
-**Human-directed. AI-assisted. Thoughtfully developed. Continuously improving.**
+I use AI as a development partner, assisting with research, implementation, troubleshooting and review. I guide the vision, define requirements, evaluate usability, test workflows and make decisions about how my projects evolve.
 
-I use AI as a development partner, helping bridge the gap between ideas and implementation. My role involves guiding the vision, defining requirements, exploring solutions, evaluating usability, testing functionality and making decisions about how my projects evolve.
+My approach emphasizes:
 
-I believe responsible AI-assisted development involves more than generating code. It requires curiosity, critical thinking, meaningful testing, review, refinement and accountability.
+- **Purposeful design:** practical, intuitive tools and maintainable systems.
+- **Testing and refinement:** structured development, automated checks and hands-on testing.
+- **Security and privacy:** investigating potential weaknesses, protecting data and considering recovery.
+- **Transparency and accountability:** documenting limitations, learning from problems and improving over time.
 
-My development approach emphasizes:
+AI can help turn ideas into working software, but it doesn't replace critical thinking, verification or responsibility for the result.
 
-- Purposeful and intuitive design.
-- Logical, maintainable and connected systems.
-- Structured planning and incremental development.
-- Automated and practical hands-on testing.
-- Technical review and investigation of potential weaknesses.
-- Security awareness, privacy and data protection.
-- Transparency about capabilities and limitations.
-- Continuous learning and improvement.
+---
 
-I don't expect every implementation to be perfect, but I believe in investigating problems, learning from them and working toward better solutions.
-
-## ⚒️ Featured Project
+## Featured Project
 
 ### RandoForge — Multiworld Studio
 
-**Created by ArcticJakal | Currently in private development**
+**Created by ArcticJakal · Currently in private development**
 
-RandoForge began as a creative way to enhance my own randomizer streaming experience and has evolved into a much broader software project.
+RandoForge began as a way to enhance my randomizer streaming experience and has evolved into a broader vision for a unified gaming frontend and multiworld management studio.
 
-Its long-term vision is to provide a unified gaming frontend and management studio for discovering, configuring, creating, playing, tracking and streaming randomizers and multiworld experiences.
+Its long-term direction is organized around six pillars:
 
-### Six Pillars of RandoForge
+| Pillar | Long-term vision |
+| --- | --- |
+| Discover | Games, randomizers, metadata and resources |
+| Configure | Settings, configurations, presets and player profiles |
+| Create | Seeds, multiworlds and challenges |
+| Play | Games, clients, trackers and session management |
+| Progress | Statistics, achievements and personal milestones |
+| Broadcast | Reactive cards, overlays and streaming experiences |
 
-| Pillar | Vision |
-|---|---|
-| 🧭 Discover | Games, randomizers, metadata and resources |
-| ⚙️ Configure | Settings, configurations, presets and player profiles |
-| ⚒️ Create | Seeds, multiworlds and challenges |
-| 🎮 Play | Games, clients, trackers and session management |
-| 📊 Progress | Statistics, achievements and personal milestones |
-| 📡 Broadcast | Reactive cards, overlays and streaming experiences |
+Development currently focuses on the Archipelago ecosystem, with broader randomizer support envisioned for the future. These pillars describe the product vision, not a list of completed features.
 
-Development currently focuses on the Archipelago ecosystem, with broader randomizer support envisioned for the future.
+RandoForge follows a human-directed, AI-assisted development process that prioritizes usability, documented testing, technical review, data integrity, recovery and security awareness.
 
-RandoForge follows a human-directed, AI-assisted development process, with an emphasis on usability, documented testing, technical review, data integrity, recovery and security awareness.
+---
 
-## 💡 Interests & Areas of Exploration
+## Interests & Exploration
 
-- Logical and analytical problem-solving
-- Systems thinking and application design
-- User experience and usability
-- AI-assisted development
-- Gaming, randomizers and multiworld ecosystems
-- Automation and workflow improvement
-- Data organization, privacy and portability
-- Software testing and quality assurance
-- Streaming and interactive experiences
-- Creative technology
+**Design & problem-solving** — Systems thinking, application design, usability, organization and creative technology.
 
-## 🛠️ Technologies & Tools
+**Gaming & creation** — Retro gaming, randomizers, multiworlds, streaming and interactive experiences.
 
-I'm expanding my technical understanding through hands-on projects and AI-assisted development.
+**Development & automation** — AI-assisted development, integrated workflows, software testing, privacy and data portability.
 
-### Application Technologies I'm Exploring
+## Tools & Technologies I'm Exploring
 
-Python · JavaScript · HTML · CSS · SQLite · YAML · JSON
+| Area | Technologies and tools |
+| --- | --- |
+| Application development | Python, JavaScript, HTML, CSS |
+| Data & configuration | SQLite, YAML, JSON |
+| Development workflow | Git, GitHub, VS Code, GitHub Actions |
+| AI-assisted development | ChatGPT, Codex, GitHub Copilot |
+| Automation & productivity | Google Apps Script, Google Workspace |
+| Gaming & streaming | Archipelago, OBS Studio |
 
-### Development Tools & Workflows
+These reflect tools and technologies I work with or explore through my projects, rather than a claim of professional expertise in each of them.
 
-Git · GitHub · Visual Studio Code · GitHub Actions · Codex · GitHub Copilot · ChatGPT
+## Connect With Me
 
-### Automation & Productivity
-
-Google Apps Script · Google Workspace · Integrated workflows
-
-### Gaming & Creative Ecosystems
-
-Archipelago · Randomizers · Retro Gaming · OBS Studio · Content Creation
-
-These are technologies and environments I work with or am exploring through my projects, rather than a claim of professional expertise in each of them.
-
-## 🌌 Beyond Development
-
-Software development is one of several creative outlets for me.
-
-I enjoy gaming, content creation, retro games, randomizers, creative projects, practical problem-solving and discovering new ways technology can enhance everyday experiences.
-
-I'm particularly interested in combining seemingly different interests to create something unique, useful or simply fun.
-
-## 🌐 Connect With Me
-
-- [YouTube — ArcticJakal](https://www.youtube.com/@ArcticJakal)
-- [Public Contact](mailto:contact.arcticjakal@gmail.com)
+[YouTube — ArcticJakal](https://www.youtube.com/@ArcticJakal) · [Public contact](mailto:contact.arcticjakal@gmail.com)
 
 ---
 
 **Always learning. Always exploring. Always creating.**
 
-❄️ Created in Alaska | ArcticJakal
+Created in Alaska · ArcticJakal
