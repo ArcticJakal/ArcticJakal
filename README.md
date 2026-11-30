@@ -81,7 +81,17 @@ These reflect tools and technologies I work with or explore through my projects,
 
 ## Connect With Me
 
-[YouTube — ArcticJakal](https://www.youtube.com/@ArcticJakal) · [Public contact](mailto:contact.arcticjakal@gmail.com)
+**Streaming & content**
+
+[YouTube](https://www.youtube.com/@ArcticJakal) · [Twitch](https://www.twitch.tv/arcticjakal) · [Kick](https://kick.com/arcticjakal) · [Rumble](https://rumble.com/user/ArcticJakal)
+
+**Social media**
+
+[X — @ArcticJakal86](https://x.com/ArcticJakal86)
+
+**Contact & support**
+
+[Public email](mailto:contact.arcticjakal@gmail.com) · [Support ArcticJakal via StreamElements](https://streamelements.com/arcticjakal/tip)
 
 ---
 
