@@ -56,6 +56,10 @@ Development currently focuses on the Archipelago ecosystem, with broader randomi
 
 RandoForge follows a human-directed, AI-assisted development process that prioritizes usability, documented testing, technical review, data integrity, recovery and security awareness.
 
+The RandoForge ecosystem also includes **RandoForge Update Manager (RFUM)**, an independently versioned companion for installation management, updates, backups and recovery.
+
+**[Explore the RandoForge ecosystem](https://github.com/ArcticJakal/RandoForge-Projects)** · [Multiworld Studio](https://github.com/ArcticJakal/RandoForge-Projects/tree/main/RandoForge) · [Update Manager](https://github.com/ArcticJakal/RandoForge-Projects/tree/main/RFUM)
+
 ---
 
 ## Interests & Exploration
