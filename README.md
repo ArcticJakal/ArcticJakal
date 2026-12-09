@@ -39,7 +39,7 @@ AI can help turn ideas into working software, but it doesn't replace critical th
 
 **Created by ArcticJakal · Currently in private development**
 
-RandoForge began as a way to enhance my randomizer streaming experience and has evolved into a broader vision for a unified gaming frontend and multiworld management studio.
+RandoForge began as ArcticJakal Card Bridge, a personal alert system that brought more style and fun to Archipelago checks and item collection through collectible-style cards, with the option to display them on stream. It has since evolved into a broader vision for a unified gaming frontend and multiworld management studio.
 
 Its long-term direction is organized around six pillars:
 
