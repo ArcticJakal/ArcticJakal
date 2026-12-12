@@ -39,7 +39,7 @@ AI can help turn ideas into working software, but it doesn't replace critical th
 
 **Created by ArcticJakal · Currently in private development**
 
-RandoForge began as ArcticJakal Card Bridge, a personal alert system that brought more style and fun to Archipelago checks and item collection through collectible-style cards, with the option to display them on stream. It has since evolved into a broader vision for a unified gaming frontend and multiworld management studio.
+RandoForge began as a personal project driven by my passion for gaming, randomizers and creative presentation. What started as customizable gameplay alerts for Archipelago gradually evolved into a broader workspace designed to simplify the gaming experience.
 
 Its long-term direction is organized around six pillars:
 
@@ -50,13 +50,15 @@ Its long-term direction is organized around six pillars:
 | Create | Seeds, multiworlds and challenges |
 | Play | Games, clients, trackers and session management |
 | Progress | Statistics, achievements and personal milestones |
-| Broadcast | Reactive cards, overlays and streaming experiences |
+| Broadcast | Gameplay alerts, overlays and creative presentation |
 
 Development currently focuses on the Archipelago ecosystem, with broader randomizer support envisioned for the future. These pillars describe the product vision, not a list of completed features.
 
+My goal is to make existing community tools easier to discover and use together while respecting their developers, independence and licensing requirements.
+
 RandoForge follows a human-directed, AI-assisted development process that prioritizes usability, documented testing, technical review, data integrity, recovery and security awareness.
 
-The RandoForge ecosystem also includes **RandoForge Update Manager (RFUM)**, an independently versioned companion for installation management, updates, backups and recovery.
+RandoForge brings the gaming experience together. Its companion, **RandoForge Update Manager (RFUM)**, helps protect the investment users make in that experience.
 
 **[Explore the RandoForge ecosystem](https://github.com/ArcticJakal/RandoForge-Projects)** · [Multiworld Studio](https://github.com/ArcticJakal/RandoForge-Projects/tree/main/RandoForge) · [Update Manager](https://github.com/ArcticJakal/RandoForge-Projects/tree/main/RFUM)
 
